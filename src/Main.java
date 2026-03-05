@@ -3,6 +3,9 @@
 public class Main {
 
 
+    public void sum(int a, int b){
+        System.out.printf("a+b=%d",a+b);
+    }
     public void b(){
         System.out.println("기능 b 추가 구현");
     }
