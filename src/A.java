@@ -4,4 +4,9 @@ public class A {
     public A(int a) {
         this.a = a;
     }
+
+    public void test2(){
+        int b=20;
+        //추가변경
+    }
 }
