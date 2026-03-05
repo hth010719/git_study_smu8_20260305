@@ -5,6 +5,9 @@ public class Main {
 
     public void sum(int a, int b){
         System.out.printf("a+b=%d",a+b);
+        System.out.println("hotfix 수정중1");
+        System.out.println("hotfix 수정중2");
+        System.out.println("hotfix 수정중3");
     }
     public void b(){
         System.out.println("기능 b 추가 구현");
